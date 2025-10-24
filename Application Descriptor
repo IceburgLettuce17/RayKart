@@ -1,0 +1,19 @@
+URL-OPERATOR: http://your.operatorurl.here/changeme
+MIDlet-Version: 1.0.5
+IGP-DEMOS: DEMOPG=DEMOPG;
+MicroEdition-Configuration: CLDC-1.1
+IGP-CATEGORIES: WN=WN;BS=BS;PROMO=PROMO;OP=OP;
+MIDlet-Name: Rayman Kart
+IGP-WN: TO07=TO07_WN;STTH=STTH_WN;SPBK=SPBK_WN;DOND=DOND_WN;
+MIDlet-Jar-Size: 500373
+URL-PT: 0
+IGP-VERSION: 1.5.0
+IGP-PROMOS: RRRA=RRRA;RF08=RF08;LNUR=LNUR;
+MIDlet-Vendor: Gameloft SA
+IGP-BS: MMN=MMN_BS;BUBA=BUBA_BS;DOGZ=DOGZ_BS;BBRK=BBRK_BS;
+MIDlet-Icon: /icon.png
+URL-TEMPLATE-GAME: http://github.com/IceburgLettuce17
+MIDlet-1: Rayman Kart,/icon.png,GloftRKRT
+MIDlet-Description: Bunnies can't use phones but they can race karts.
+MicroEdition-Profile: MIDP-2.1
+MIDlet-Jar-URL: RaymanKart_NOKIA_N80_EN_DE_SP_FR_IT_PT_IGP_103.jar
